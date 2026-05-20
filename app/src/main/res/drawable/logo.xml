@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder: replace with logo.png by running setup_icons.py -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0D0D1A" />
+        </shape>
+    </item>
+    <item
+        android:top="20dp"
+        android:bottom="20dp"
+        android:left="20dp"
+        android:right="20dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="linear"
+                android:startColor="#5B2D8E"
+                android:endColor="#00E5FF"
+                android:angle="135" />
+        </shape>
+    </item>
+</layer-list>

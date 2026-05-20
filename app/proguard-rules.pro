@@ -1,0 +1,3 @@
+-keep class com.myzone.app.** { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
